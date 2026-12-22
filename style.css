@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; text-align: center; background: #f2f2f2; }
+input, button { padding: 8px 14px; margin: 3px; font-size: 16px; }
+input[type=text] { width: 220px; }
+button, input[type=button] { cursor: pointer; border: none; border-radius: 5px; background: #007bff; color: white; }
+button:hover, input[type=button]:hover { background: #0056b3; }
